@@ -1,0 +1,11 @@
+[[edge_functions]]
+function = "login"
+path = "/login"
+
+[[edge_functions]]
+function = "gate"
+path = "/*"
+
+[[edge_functions]]
+function = "logout"
+path = "/logout"
